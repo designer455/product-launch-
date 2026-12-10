@@ -6,32 +6,28 @@
   <meta name="x-apple-disable-message-reformatting" />
   <meta name="color-scheme" content="light dark" />
   <meta name="supported-color-schemes" content="light dark" />
-  <title>Introducing 4 New Ayurvedic Essentials from Kairali</title>
+  <title>VEDANEST – A New Range of OTC Ayurvedic Products | Kairali Ayurvedic Products Pvt. Ltd.</title>
 
   <!--
   ==============================================================================
-  KAIRALI AYURVEDIC PRODUCTS — FOUR NEW PRODUCT LAUNCH EMAILER (emailer.html)
-  MANAGER REVISION — LIGHT EDITORIAL AYURVEDIC DESIGN (PENDING ASTHA'S COPY)
+  VEDANEST OFFICIAL LAUNCH EMAILER — MASTER DESIGN REVISION (emailer.html)
+  KAIRALI AYURVEDIC PRODUCTS PVT. LTD.
   ==============================================================================
 
-  COLOUR DISTRIBUTION:
-    - Warm Ivory  #FBF8F0 (~65% dominant background)
-    - Soft Sage   #DDE3C8 / #EEF2E2 (~20% supporting bands)
-    - Forest Green #0D2D20 (~10% headings, typography & selective accents)
-    - Muted Gold  #C9A45C (~5% dividers, botanical ornaments & primary CTA)
+  BRAND COLOUR SYSTEM (NO PALE GREEN):
+    - Warm Ivory:        #FBF8F0 (Main background)
+    - Deep Forest Green: #0D2D20 (Full-width product headers, headings, footer)
+    - Muted Gold:        #C9A45C (Separators, accents, bullets, submit CTA)
+    - Warm Sand:         #E9E0D0 (Subtle borders & warm editorial accents)
+    - Dark Text:         #292820 (Body copy)
 
   IMAGE CONFIGURATION — REPLACE THESE 6 PLACEHOLDERS WITH YOUR HTTPS URLS:
-    1. KAIRALI_LOGO_URL             -> Direct HTTPS URL to Kairali brand logo
-    2. HERO_COMBINED_PRODUCTS_URL   -> Direct HTTPS URL to combined 4-products-on-one-stone-stand image
-    3. VEDA_FRESH_IMAGE_URL         -> Direct HTTPS URL to Veda Fresh product image
-    4. VAA_OIL_IMAGE_URL            -> Direct HTTPS URL to Vaa Oil product image
-    5. TRIPHALA_TABLETS_IMAGE_URL   -> Direct HTTPS URL to Triphala Tablets product image
-    6. KIZHI_POTLI_IMAGE_URL        -> Direct HTTPS URL to Kizhi Potli with Kairtis Oil product image
-
-  CONTENT STATUS — MODULAR SLOTS FOR ASTHA'S FINAL COPY:
-    Search for `[ASTHA COPY SLOT:` in this file to replace any headline,
-    product description, benefit list, or partner copy cleanly without touching
-    layout or image code. No copy is baked into images.
+    1. KAIRALI_LOGO_URL             -> Direct HTTPS URL to Kairali brand logo (PNG recommended for Outlook)
+    2. HERO_COMBINED_PRODUCTS_URL   -> Direct HTTPS URL to combined 4-products-on-one-stone-stand PNG
+    3. VEDA_FRESH_IMAGE_URL         -> Direct HTTPS URL to Veda Fresh transparent PNG
+    4. VAA_OIL_IMAGE_URL            -> Direct HTTPS URL to Vaa Oil transparent PNG
+    5. TRIPHALA_TABLETS_IMAGE_URL   -> Direct HTTPS URL to Triphala Tablets transparent PNG
+    6. KIZHI_POTLI_IMAGE_URL        -> Direct HTTPS URL to Kizhi Potli with 10ml Kairtis Oil transparent PNG
 
   BEFORE PASTING INTO AN ESP:
     - Replace all 6 image placeholders with live HTTPS URLs.
@@ -51,17 +47,15 @@
   <![endif]-->
 
   <style type="text/css">
-    @import url('https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Roboto:wght@400;500;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&display=swap');
 
     :root {
       --warm-ivory: #FBF8F0;
-      --soft-sage: #DDE3C8;
-      --soft-sage-light: #EEF2E2;
       --forest-green: #0D2D20;
       --muted-gold: #C9A45C;
-      --muted-gold-text: #7B5D20;
-      --text-dark: #343A32;
-      --text-muted: #535C50;
+      --muted-gold-text: #7D5E22;
+      --warm-sand: #E9E0D0;
+      --dark-text: #292820;
     }
 
     body, table, td, a {
@@ -82,14 +76,15 @@
       display: block;
       box-shadow: none !important;
       filter: none !important;
+      object-fit: contain;
     }
     body {
       margin: 0 !important;
       padding: 0 !important;
       width: 100% !important;
-      background-color: #EDE8DC;
-      font-family: 'Roboto', Arial, Helvetica, sans-serif;
-      color: #343A32;
+      background-color: #E9E0D0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #292820;
     }
     a[x-apple-data-detectors] {
       color: inherit !important;
@@ -102,12 +97,12 @@
     .k-textarea {
       width: 100%;
       box-sizing: border-box;
-      font-family: 'Roboto', Arial, Helvetica, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       font-size: 13px;
-      color: #343A32;
-      background-color: #FFFFFF;
-      border: 1px solid #C9C2B0;
-      border-radius: 5px;
+      color: #292820;
+      background-color: #FBF8F0;
+      border: 1px solid #C9BFA9;
+      border-radius: 4px;
       padding: 8px 11px;
     }
     .k-input,
@@ -123,6 +118,7 @@
     .k-textarea:focus {
       outline: none;
       border-color: #0D2D20;
+      background-color: #FFFFFF;
     }
     .k-input.is-invalid,
     .k-select.is-invalid {
@@ -139,11 +135,11 @@
     .k-preselect-note {
       margin: 0 0 16px 0;
       padding: 10px 14px;
-      background-color: #DDE3C8;
+      background-color: #E9E0D0;
       color: #0D2D20;
-      border-radius: 5px;
+      border-radius: 4px;
       font-size: 12px;
-      font-weight: 500;
+      font-weight: bold;
       text-align: center;
     }
     .k-status {
@@ -155,13 +151,13 @@
       text-align: left;
     }
     .k-status--notice {
-      background-color: #FFF9EB;
+      background-color: #FBF8F0;
       border: 1px solid #C9A45C;
-      color: #343A32;
+      color: #292820;
     }
     .k-status--success {
-      background-color: #EDF5EE;
-      border: 1px solid #3C7A49;
+      background-color: #F4F8F4;
+      border: 1px solid #0D2D20;
       color: #0D2D20;
     }
     .k-status--error {
@@ -170,32 +166,36 @@
       color: #7D1E1F;
     }
 
-    /* Mobile Responsive Breakpoint */
-    @media only screen and (max-width: 620px) {
+    @media only screen and (max-width: 640px) {
       .email-container {
         width: 100% !important;
         max-width: 100% !important;
       }
       .mobile-pad {
-        padding-left: 20px !important;
-        padding-right: 20px !important;
+        padding-left: 18px !important;
+        padding-right: 18px !important;
       }
-      .editorial-col {
+      .header-bar-right {
+        display: none !important;
+      }
+      .product-col-img,
+      .product-col-text {
         display: block !important;
         width: 100% !important;
         max-width: 100% !important;
         padding-left: 0 !important;
         padding-right: 0 !important;
       }
-      .editorial-text {
-        padding-top: 18px !important;
+      .product-col-text {
+        padding-top: 16px !important;
       }
       .product-img {
-        max-width: 300px !important;
+        width: 100% !important;
+        max-width: 340px !important;
         margin: 0 auto !important;
       }
       .hero-img {
-        max-width: 320px !important;
+        max-width: 330px !important;
       }
       .form-col {
         display: block !important;
@@ -205,371 +205,472 @@
         padding-right: 0 !important;
         padding-bottom: 12px !important;
       }
-      .hero-heading {
-        font-size: 27px !important;
-        line-height: 34px !important;
+      .brand-wordmark {
+        font-size: 32px !important;
+        line-height: 38px !important;
       }
       .section-heading {
-        font-size: 23px !important;
-        line-height: 30px !important;
+        font-size: 24px !important;
+        line-height: 31px !important;
       }
     }
 
-    /* Dark Mode Support */
     @media (prefers-color-scheme: dark) {
-      body, .email-bg { background-color: #101613 !important; }
-      .band-ivory { background-color: #17201B !important; }
-      .band-sage { background-color: #1E2923 !important; }
-      .band-sage-rich { background-color: #222F28 !important; }
-      .form-panel { background-color: #17201B !important; border-color: #4D5E52 !important; }
+      body, .email-bg { background-color: #141310 !important; }
+      .band-ivory { background-color: #1C1B17 !important; }
+      .band-sand { background-color: #24221C !important; }
+      .form-panel { background-color: #1C1B17 !important; border-color: #C9A45C !important; }
       .text-forest { color: #FBF8F0 !important; }
-      .text-body { color: #D7DDD6 !important; }
+      .text-body { color: #E2DDD2 !important; }
       .text-gold-label { color: #D8B774 !important; }
     }
   </style>
 </head>
-<body style="margin:0; padding:0; background-color:#EDE8DC; font-family:'Roboto', Arial, Helvetica, sans-serif;">
+<body style="margin:0; padding:0; background-color:#E9E0D0; font-family:Arial, Helvetica, sans-serif; color:#292820;">
 
   <!-- Hidden Email Preheader -->
-  <div style="display:none; font-size:1px; color:#EDE8DC; line-height:1px; max-height:0px; max-width:0px; opacity:0; overflow:hidden;">
-    Explore four new Ayurvedic products, their benefits and business partnership opportunities.&#847;&#847;&#847;&#847;&#847;&#847;&#847;&#847;
+  <div style="display:none; font-size:1px; color:#E9E0D0; line-height:1px; max-height:0px; max-width:0px; opacity:0; overflow:hidden;">
+    Inspired by Timeless Ayurveda, created for Modern Living. Introducing VEDANEST — Kairali&rsquo;s new OTC Ayurvedic division.&#847;&#847;&#847;&#847;&#847;&#847;&#847;&#847;
   </div>
 
   <!-- Outer Canvas -->
-  <table role="presentation" class="email-bg" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EDE8DC;">
+  <table role="presentation" class="email-bg" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#E9E0D0;">
     <tr>
-      <td align="center" style="padding:26px 12px;">
+      <td align="center" style="padding:24px 10px;">
         <!--[if mso]>
-        <table role="presentation" align="center" width="600" cellpadding="0" cellspacing="0" border="0">
+        <table role="presentation" align="center" width="640" cellpadding="0" cellspacing="0" border="0">
         <tr><td>
         <![endif]-->
 
-        <!-- Main 600px Luminous Ayurvedic Editorial Container -->
-        <table role="presentation" class="email-container" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px; width:100%; background-color:#FBF8F0; border:1px solid #DFD7C5;">
+        <!-- Main 640px Luxury Editorial Email Container -->
+        <table role="presentation" class="email-container" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:640px; width:100%; background-color:#FBF8F0; border:1px solid #D7CCBA;">
 
-          <!-- Selective Forest Green + Gold Top Editorial Trim -->
+          <!-- Deep Forest Green + Muted Gold Top Trim -->
           <tr>
-            <td style="height:4px; background-color:#0D2D20; font-size:1px; line-height:1px;">&nbsp;</td>
+            <td style="height:5px; background-color:#0D2D20; font-size:1px; line-height:1px;">&nbsp;</td>
           </tr>
           <tr>
             <td style="height:2px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
           </tr>
 
           <!-- ============================================================
-               SECTION A + B: WARM IVORY HEADER & LUMINOUS HERO SECTION
+               HERO SECTION (COMPACT, BALANCED, WARM IVORY)
                ============================================================ -->
           <tr>
-            <td align="center" class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:28px 36px 20px 36px;">
-              <!-- Kairali Logo -->
-              <img src="assets/kairali-logo.svg" alt="Kairali Ayurvedic Products – Health through Ayurveda since 1908" width="144" style="width:144px; max-width:144px; height:auto; margin:0 auto;" />
+            <td align="center" class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:26px 32px 14px 32px;">
+              <img src="assets/kairali-logo.svg" alt="Kairali Ayurvedic Products Pvt. Ltd." width="128" style="width:128px; max-width:128px; height:auto; margin:0 auto;" />
+              <p class="text-gold-label" style="margin:10px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; letter-spacing:2.4px; text-transform:uppercase; color:#7D5E22;">
+                KAIRALI AYURVEDIC PRODUCTS PVT. LTD.
+              </p>
 
-              <!-- Subtle Botanical & Gold Campaign Label -->
-              <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:14px auto 0 auto;">
-                <tr>
-                  <td style="border-top:1px solid #C9A45C; border-bottom:1px solid #C9A45C; padding:5px 18px;">
-                    <span class="text-gold-label" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:10px; font-weight:700; letter-spacing:2.6px; text-transform:uppercase; color:#7B5D20;">
-                      NEW PRODUCT COLLECTION &nbsp;&middot;&nbsp; SINCE 1908
-                    </span>
-                  </td>
-                </tr>
-              </table>
-
-              <!-- [ASTHA COPY SLOT: HERO HEADLINE & SUBTITLE] -->
-              <h1 class="hero-heading text-forest" style="margin:24px 0 0 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:33px; line-height:41px; font-weight:500; color:#0D2D20;">
-                Four New Ways to Embrace Everyday Wellness.
+              <h1 class="brand-wordmark text-forest" style="margin:12px 0 0 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:38px; line-height:44px; font-weight:700; letter-spacing:4px; color:#0D2D20;">
+                VEDANEST
               </h1>
+              <p class="text-forest" style="margin:5px 0 0 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:17px; line-height:24px; font-style:italic; color:#0D2D20;">
+                A New Range of OTC Ayurvedic Products
+              </p>
 
-              <!-- Minimal Gold Diamond Botanical Divider -->
-              <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:18px auto;">
+              <!-- Gold Diamond Separator -->
+              <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:14px auto;">
                 <tr>
-                  <td style="width:44px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
-                  <td style="padding:0 10px; color:#C9A45C; font-size:11px; line-height:11px;">&#9670;</td>
-                  <td style="width:44px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
+                  <td style="width:46px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
+                  <td style="padding:0 10px; color:#C9A45C; font-size:10px; line-height:10px;">&#9670;</td>
+                  <td style="width:46px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
                 </tr>
               </table>
 
-              <p class="text-body" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; color:#535C50;">
-                Discover Kairali&rsquo;s latest Ayurvedic essentials, inspired by traditional wisdom and created for everyday wellness.
+              <p class="text-body" style="margin:0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:19px; line-height:26px; font-style:italic; color:#292820;">
+                &ldquo;Inspired by Timeless Ayurveda, created for Modern Living.&rdquo;
               </p>
-              <!-- [/ASTHA COPY SLOT: HERO] -->
             </td>
           </tr>
 
-          <!-- Hero Combined 4-Product Image on Luminous Warm Ivory Canvas (30% reduced size, zero artificial shadow, no hero CTA button) -->
+          <!-- Combined 4-Product Hero Image on Warm Ivory -->
           <tr>
-            <td align="center" class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:10px 28px 34px 28px; border-bottom:1px solid #DDE3C8;">
-              <img class="hero-img" src="assets/hero-collection-banner.png" alt="Kairali Four New Ayurvedic Products arranged together on one common stone stand: Veda Fresh, Vaa Oil, Triphala Tablets, and Kizhi Potli with Free Kairtis Oil" width="390" style="width:100%; max-width:390px; height:auto; margin:0 auto;" />
-            </td>
-          </tr>
-
-          <!-- Subtle Soft Sage Editorial Transition Strip -->
-          <tr>
-            <td align="center" class="band-sage mobile-pad" style="background-color:#EEF2E2; padding:14px 28px; border-bottom:1px solid #DDE3C8;">
-              <p class="text-forest" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:11px; font-weight:500; letter-spacing:1.6px; text-transform:uppercase; color:#0D2D20;">
-                Rooted in Ayurveda &nbsp;&nbsp;<span style="color:#C9A45C;">&bull;</span>&nbsp;&nbsp; Traditional Botanicals &nbsp;&nbsp;<span style="color:#C9A45C;">&bull;</span>&nbsp;&nbsp; Everyday Rituals
-              </p>
+            <td align="center" class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:6px 24px 28px 24px; border-bottom:1px solid #E9E0D0;">
+              <img class="hero-img" src="assets/hero-collection-banner.png" alt="VEDANEST OTC Ayurvedic Product Range: Veda Fresh, Vaa Oil, Triphala Tablets, and Kizhi Potli with 10ml Kairtis Oil" width="400" style="width:100%; max-width:400px; height:auto; margin:0 auto; object-fit:contain;" />
             </td>
           </tr>
 
           <!-- ============================================================
-               SECTION C: FOUR PRODUCT EDITORIAL SHOWCASE (WARM IVORY / SOFT SAGE)
+               FROM THE DESK OF THE MANAGING DIRECTOR (EDITORIAL LETTER)
                ============================================================ -->
           <tr>
-            <td align="center" class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:38px 32px 16px 32px;">
-              <!-- [ASTHA COPY SLOT: PRODUCT SECTION INTRO] -->
-              <p class="text-gold-label" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; color:#7B5D20;">
-                CRAFTED FOR DAILY RITUALS
+            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:32px 38px 34px 38px; border-bottom:1px solid #E9E0D0;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-left:3px solid #C9A45C; padding-left:20px;">
+                <tr>
+                  <td style="padding-left:20px;">
+                    <p class="text-gold-label" style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; letter-spacing:2px; text-transform:uppercase; color:#7D5E22;">
+                      From the Desk of the Managing Director
+                    </p>
+                    <h2 class="section-heading text-forest" style="margin:8px 0 6px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:25px; line-height:32px; font-weight:600; color:#0D2D20;">
+                      Dear Friends and Business Associates,
+                    </h2>
+                    <p class="text-gold-label" style="margin:0 0 16px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; font-weight:bold; color:#7D5E22;">
+                      Warm Greetings from VEDANEST!
+                    </p>
+                    <p class="text-body" style="margin:0 0 13px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#292820;">
+                      At Kairali, our journey has always been guided by a deep commitment to Ayurveda, its rich heritage and the well-being of society. We continue to honour the values of traditional Ayurvedic wisdom while bringing quality wellness closer to the people we serve.
+                    </p>
+                    <p class="text-body" style="margin:0 0 13px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#292820;">
+                      It is with great pleasure that we announce the launch of <strong style="color:#0D2D20;">VEDANEST</strong>, our new division for OTC Ayurvedic products. This is another significant step in our commitment to making Ayurveda accessible and convenient for everyday wellness.
+                    </p>
+                    <p class="text-body" style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#292820;">
+                      VEDANEST begins with four products, each rooted in classical Ayurvedic tradition and designed for everyday use: <strong style="color:#0D2D20;">Veda Fresh</strong>, <strong style="color:#0D2D20;">Vaa Oil</strong>, <strong style="color:#0D2D20;">Triphala Tablets</strong> and <strong style="color:#0D2D20;">Kizhi Potli with 10ml Kairtis Oil</strong>.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ============================================================
+               THE VEDANEST RANGE — SECTION TITLE
+               ============================================================ -->
+          <tr>
+            <td align="center" class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:34px 32px 24px 32px;">
+              <p class="text-gold-label" style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; letter-spacing:2.4px; text-transform:uppercase; color:#7D5E22;">
+                OTC AYURVEDIC DIVISION
               </p>
-              <h2 class="section-heading text-forest" style="margin:8px 0 0 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:27px; line-height:34px; font-weight:500; color:#0D2D20;">
-                Introducing Our New Wellness Essentials
+              <h2 class="section-heading text-forest" style="margin:8px 0 0 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:30px; line-height:37px; font-weight:600; color:#0D2D20;">
+                The VEDANEST Range
               </h2>
               <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:14px auto 0 auto;">
                 <tr>
-                  <td style="width:48px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
+                  <td style="width:54px; height:2px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
                 </tr>
               </table>
-              <!-- [/ASTHA COPY SLOT: PRODUCT SECTION INTRO] -->
-            </td>
-          </tr>
-
-          <!-- PRODUCT 01: VEDA FRESH (Warm Ivory #FBF8F0) -->
-          <tr>
-            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:26px 28px 34px 28px; border-bottom:1px solid #E4DEC9;">
-              <!-- [ASTHA COPY SLOT: PRODUCT 01 - VEDA FRESH] -->
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
-                <tr>
-                  <td align="center">
-                    <p class="text-gold-label" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#7B5D20;">
-                      01 &nbsp;&middot;&nbsp; HERBAL ORAL CARE TABLET
-                    </p>
-                  </td>
-                </tr>
-              </table>
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                <tr>
-                  <td class="editorial-col" width="52%" valign="middle" align="center" style="padding-right:16px;">
-                    <img class="product-img" src="assets/veda-fresh.png" alt="Kairali Veda Fresh Herbal Oral Care Tablet – 60 Tablets" width="305" style="width:100%; max-width:305px; height:auto; margin:0 auto;" />
-                  </td>
-                  <td class="editorial-col editorial-text" width="48%" valign="middle" style="padding-left:6px;">
-                    <h3 class="text-forest" style="margin:0 0 10px 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:26px; line-height:32px; font-weight:600; color:#0D2D20;">
-                      Veda Fresh
-                    </h3>
-                    <p class="text-body" style="margin:0 0 14px 0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#535C50;">
-                      Ayurvedic tablet toothpaste crafted for convenient daily oral hygiene.
-                    </p>
-                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Chew &amp; Gargle</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">No Paste Required</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">No Brush Required</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20;">Provides Lasting Freshness</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <!-- [/ASTHA COPY SLOT: PRODUCT 01] -->
-            </td>
-          </tr>
-
-          <!-- PRODUCT 02: VAA OIL (Soft Sage #EEF2E2) -->
-          <tr>
-            <td class="band-sage mobile-pad" style="background-color:#EEF2E2; padding:32px 28px 34px 28px; border-bottom:1px solid #DDE3C8;">
-              <!-- [ASTHA COPY SLOT: PRODUCT 02 - VAA OIL] -->
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
-                <tr>
-                  <td align="center">
-                    <p class="text-gold-label" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#7B5D20;">
-                      02 &nbsp;&middot;&nbsp; AYURVEDIC ORAL CARE OIL
-                    </p>
-                  </td>
-                </tr>
-              </table>
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="rtl">
-                <tr>
-                  <td class="editorial-col" width="52%" valign="middle" align="center" dir="ltr" style="padding-left:16px;">
-                    <img class="product-img" src="assets/veda-oil.png" alt="Kairali Vaa Oil Ayurvedic Oral Care Oil" width="305" style="width:100%; max-width:305px; height:auto; margin:0 auto;" />
-                  </td>
-                  <td class="editorial-col editorial-text" width="48%" valign="middle" dir="ltr" style="padding-right:6px;">
-                    <h3 class="text-forest" style="margin:0 0 10px 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:26px; line-height:32px; font-weight:600; color:#0D2D20;">
-                      Vaa Oil
-                    </h3>
-                    <p class="text-body" style="margin:0 0 14px 0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#535C50;">
-                      Formulated for traditional Ayurvedic oil-pulling and daily freshness.
-                    </p>
-                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Traditional Oil Pulling</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Oral Care</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Gum Care</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20;">Swish &amp; Spit</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <!-- [/ASTHA COPY SLOT: PRODUCT 02] -->
-            </td>
-          </tr>
-
-          <!-- PRODUCT 03: TRIPHALA TABLETS (Warm Ivory #FBF8F0) -->
-          <tr>
-            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:32px 28px 34px 28px; border-bottom:1px solid #E4DEC9;">
-              <!-- [ASTHA COPY SLOT: PRODUCT 03 - TRIPHALA TABLETS] -->
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
-                <tr>
-                  <td align="center">
-                    <p class="text-gold-label" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#7B5D20;">
-                      03 &nbsp;&middot;&nbsp; CLASSICAL AYURVEDIC FORMULATION
-                    </p>
-                  </td>
-                </tr>
-              </table>
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                <tr>
-                  <td class="editorial-col" width="52%" valign="middle" align="center" style="padding-right:16px;">
-                    <img class="product-img" src="assets/Triphala.png" alt="Kairali Triphala Tablets – Classical Ayurvedic Formulation, 60 Tablets" width="305" style="width:100%; max-width:305px; height:auto; margin:0 auto;" />
-                  </td>
-                  <td class="editorial-col editorial-text" width="48%" valign="middle" style="padding-left:6px;">
-                    <h3 class="text-forest" style="margin:0 0 10px 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:26px; line-height:32px; font-weight:600; color:#0D2D20;">
-                      Triphala Tablets
-                    </h3>
-                    <p class="text-body" style="margin:0 0 14px 0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#535C50;">
-                      Amalaki, Haritaki &amp; Bibhitaki in an easy daily tablet format.
-                    </p>
-                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Supports Digestion</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Promotes Bowel Regularity</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Three Classical Fruits</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20;">Convenient Tablet Form</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <!-- [/ASTHA COPY SLOT: PRODUCT 03] -->
-            </td>
-          </tr>
-
-          <!-- PRODUCT 04: KIZHI POTLI WITH KAIRTIS OIL (Soft Sage #EEF2E2) -->
-          <tr>
-            <td class="band-sage mobile-pad" style="background-color:#EEF2E2; padding:32px 28px 38px 28px; border-bottom:1px solid #DDE3C8;">
-              <!-- [ASTHA COPY SLOT: PRODUCT 04 - KIZHI POTLI WITH KAIRTIS OIL] -->
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:20px;">
-                <tr>
-                  <td align="center">
-                    <p class="text-gold-label" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:#7B5D20;">
-                      04 &nbsp;&middot;&nbsp; TRADITIONAL AYURVEDIC HERBAL MASSAGE
-                    </p>
-                  </td>
-                </tr>
-              </table>
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="rtl">
-                <tr>
-                  <td class="editorial-col" width="52%" valign="middle" align="center" dir="ltr" style="padding-left:16px;">
-                    <img class="product-img" src="assets/khizi-potli.png" alt="Kairali Kizhi Potli Traditional Ayurvedic Herbal Massage with Free Kairtis Oil 10 ml" width="305" style="width:100%; max-width:305px; height:auto; margin:0 auto;" />
-                  </td>
-                  <td class="editorial-col editorial-text" width="48%" valign="middle" dir="ltr" style="padding-right:6px;">
-                    <h3 class="text-forest" style="margin:0 0 10px 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:25px; line-height:31px; font-weight:600; color:#0D2D20;">
-                      Kizhi Potli with Kairtis Oil
-                    </h3>
-                    <p class="text-body" style="margin:0 0 14px 0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#535C50;">
-                      Soothing herbal massage potli accompanied by complimentary Kairtis Oil.
-                    </p>
-                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Traditional Herbal Massage</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Joint &amp; Knee Comfort</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20; padding-bottom:5px;">Supports Muscle Relaxation</td>
-                      </tr>
-                      <tr>
-                        <td width="16" valign="top" style="color:#C9A45C; font-size:16px; line-height:24px; font-weight:bold;">&bull;</td>
-                        <td class="text-forest" style="font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:24px; font-weight:500; color:#0D2D20;">Free Kairtis Oil &ndash; 10 ml</td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-              <!-- [/ASTHA COPY SLOT: PRODUCT 04] -->
             </td>
           </tr>
 
           <!-- ============================================================
-               SECTION D: LIGHT SOFT SAGE PARTNER SECTION + SECTION E: ENQUIRY FORM
-               (NO DARK-GREEN BLOCK, NO RETAILER/DISTRIBUTOR BUTTONS)
+               PRODUCT 01: FULL-WIDTH FOREST GREEN HEADER + VEDA FRESH
                ============================================================ -->
-          <tr id="enquiry-form">
-            <td class="band-sage-rich mobile-pad" style="background-color:#DDE3C8; padding:42px 30px 44px 30px; border-top:2px solid #C9A45C;">
+          <tr>
+            <td style="background-color:#0D2D20; padding:13px 26px; border-bottom:2px solid #C9A45C;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                <!-- [ASTHA COPY SLOT: PARTNER WITH KAIRALI] -->
                 <tr>
-                  <td align="center" style="padding-bottom:26px;">
-                    <p class="text-gold-label" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:11px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; color:#7B5D20;">
-                      PARTNER WITH KAIRALI
+                  <td align="left" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:17px; font-weight:bold; letter-spacing:1px; color:#C9A45C;">01</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#C9A45C; padding:0 8px;">&middot;</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; letter-spacing:2.2px; text-transform:uppercase; color:#FBF8F0;">ORAL CARE</span>
+                  </td>
+                  <td class="header-bar-right" align="right" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:10px; font-weight:bold; letter-spacing:1.8px; text-transform:uppercase; color:#C9A45C;">VEDANEST COLLECTION</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:26px 20px 30px 14px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="product-col-img" width="58%" valign="middle" align="center" style="padding-right:10px;">
+                    <img class="product-img" src="assets/veda-fresh.png" alt="VEDANEST Veda Fresh – Ayurvedic Tablet Toothpaste" width="355" style="width:100%; max-width:355px; height:auto; margin:0 auto; object-fit:contain;" />
+                  </td>
+                  <td class="product-col-text" width="42%" valign="middle" style="padding-left:8px;">
+                    <h3 class="text-forest" style="margin:0 0 4px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:27px; line-height:33px; font-weight:700; color:#0D2D20;">
+                      Veda Fresh
+                    </h3>
+                    <p class="text-forest" style="margin:0 0 2px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; font-weight:bold; color:#0D2D20;">
+                      Ayurvedic Tablet Toothpaste
                     </p>
-                    <h2 class="section-heading text-forest" style="margin:10px 0 0 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:28px; line-height:35px; font-weight:500; color:#0D2D20;">
-                      Let&rsquo;s Grow Together with Kairali
-                    </h2>
-                    <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:14px auto;">
+                    <p class="text-gold-label" style="margin:0 0 12px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:14px; line-height:20px; font-style:italic; color:#7D5E22;">
+                      Simply Chew &amp; Gargle
+                    </p>
+                    <p class="text-body" style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#292820;">
+                      Simply chew and gargle every morning and evening after dinner. No chemicals, no paste, no brush.
+                    </p>
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #E9E0D0; padding-top:10px;">
                       <tr>
-                        <td style="width:40px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
-                        <td style="padding:0 10px; color:#C9A45C; font-size:10px; line-height:10px;">&#9670;</td>
-                        <td style="width:40px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold; padding-top:8px;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-top:8px; padding-bottom:4px;">Helps control bad breath</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Supports daily oral hygiene</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Promotes oral freshness</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20;">Instant Complete Oral Cleanser</td>
                       </tr>
                     </table>
-                    <p class="text-body" style="margin:0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:15px; line-height:23px; color:#343A32;">
-                      Bring Kairali&rsquo;s Ayurvedic wellness collection to your customers. Connect with our team to explore retail, distribution, or personal product enquiries.
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ============================================================
+               PRODUCT 02: FULL-WIDTH FOREST GREEN HEADER + VAA OIL
+               ============================================================ -->
+          <tr>
+            <td style="background-color:#0D2D20; padding:13px 26px; border-bottom:2px solid #C9A45C;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="left" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:17px; font-weight:bold; letter-spacing:1px; color:#C9A45C;">02</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#C9A45C; padding:0 8px;">&middot;</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; letter-spacing:2.2px; text-transform:uppercase; color:#FBF8F0;">ORAL CARE</span>
+                  </td>
+                  <td class="header-bar-right" align="right" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:10px; font-weight:bold; letter-spacing:1.8px; text-transform:uppercase; color:#C9A45C;">VEDANEST COLLECTION</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:26px 14px 30px 24px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="rtl">
+                <tr>
+                  <td class="product-col-img" width="58%" valign="middle" align="center" dir="ltr" style="padding-left:10px;">
+                    <img class="product-img" src="assets/veda-oil.png" alt="VEDANEST Vaa Oil – Ayurvedic Oral Care Oil" width="355" style="width:100%; max-width:355px; height:auto; margin:0 auto; object-fit:contain;" />
+                  </td>
+                  <td class="product-col-text" width="42%" valign="middle" dir="ltr" style="padding-right:8px;">
+                    <h3 class="text-forest" style="margin:0 0 4px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:27px; line-height:33px; font-weight:700; color:#0D2D20;">
+                      Vaa Oil
+                    </h3>
+                    <p class="text-forest" style="margin:0 0 2px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; font-weight:bold; color:#0D2D20;">
+                      Ayurvedic Oral Care Oil
+                    </p>
+                    <p class="text-gold-label" style="margin:0 0 12px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:14px; line-height:20px; font-style:italic; color:#7D5E22;">
+                      Traditional Ayurvedic Oil-Pulling
+                    </p>
+                    <p class="text-body" style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#292820;">
+                      Begin each day by caring for your mouth with Vaa Oil, as soon as you wake up.
+                    </p>
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #E9E0D0;">
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold; padding-top:8px;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-top:8px; padding-bottom:4px;">Promotes fresh breath all day</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Improves oral health</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Helps prevent Pyorrhoea</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Supports healthy gums</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20;">Helps maintain oral cleanliness</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ============================================================
+               PRODUCT 03: FULL-WIDTH FOREST GREEN HEADER + TRIPHALA TABLETS
+               ============================================================ -->
+          <tr>
+            <td style="background-color:#0D2D20; padding:13px 26px; border-bottom:2px solid #C9A45C;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="left" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:17px; font-weight:bold; letter-spacing:1px; color:#C9A45C;">03</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#C9A45C; padding:0 8px;">&middot;</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; letter-spacing:2.2px; text-transform:uppercase; color:#FBF8F0;">DIGESTIVE WELLNESS</span>
+                  </td>
+                  <td class="header-bar-right" align="right" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:10px; font-weight:bold; letter-spacing:1.8px; text-transform:uppercase; color:#C9A45C;">VEDANEST COLLECTION</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:26px 20px 30px 14px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td class="product-col-img" width="58%" valign="middle" align="center" style="padding-right:10px;">
+                    <img class="product-img" src="assets/Triphala.png" alt="VEDANEST Triphala Tablets – Digestive Wellness" width="355" style="width:100%; max-width:355px; height:auto; margin:0 auto; object-fit:contain;" />
+                  </td>
+                  <td class="product-col-text" width="42%" valign="middle" style="padding-left:8px;">
+                    <h3 class="text-forest" style="margin:0 0 4px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:27px; line-height:33px; font-weight:700; color:#0D2D20;">
+                      Triphala Tablets
+                    </h3>
+                    <p class="text-forest" style="margin:0 0 2px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; font-weight:bold; color:#0D2D20;">
+                      Classical Wisdom. Convenient Tablet Form.
+                    </p>
+                    <p class="text-gold-label" style="margin:0 0 12px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:14px; line-height:20px; font-style:italic; color:#7D5E22;">
+                      Three Fruits. One Time-Tested Tradition.
+                    </p>
+                    <p class="text-body" style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#292820;">
+                      Helps maintain smooth bowel movement every day and supports natural digestive function.
+                    </p>
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #E9E0D0;">
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold; padding-top:8px;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-top:8px; padding-bottom:4px;">Supports digestive health</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Helps maintain bowel regularity</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Supports natural digestive function</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20;">Traditionally used for digestive wellness</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ============================================================
+               PRODUCT 04: FULL-WIDTH FOREST GREEN HEADER + KIZHI POTLI
+               ============================================================ -->
+          <tr>
+            <td style="background-color:#0D2D20; padding:13px 26px; border-bottom:2px solid #C9A45C;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="left" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:17px; font-weight:bold; letter-spacing:1px; color:#C9A45C;">04</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold; color:#C9A45C; padding:0 8px;">&middot;</span>
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; letter-spacing:2.2px; text-transform:uppercase; color:#FBF8F0;">JOINT &amp; MUSCLE CARE</span>
+                  </td>
+                  <td class="header-bar-right" align="right" valign="middle">
+                    <span style="font-family:Arial, Helvetica, sans-serif; font-size:10px; font-weight:bold; letter-spacing:1.8px; text-transform:uppercase; color:#C9A45C;">VEDANEST COLLECTION</span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:26px 14px 34px 24px; border-bottom:1px solid #E9E0D0;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="rtl">
+                <tr>
+                  <td class="product-col-img" width="58%" valign="middle" align="center" dir="ltr" style="padding-left:10px;">
+                    <img class="product-img" src="assets/khizi-potli.png" alt="VEDANEST Kizhi Potli with 10ml Kairtis Oil Free" width="355" style="width:100%; max-width:355px; height:auto; margin:0 auto; object-fit:contain;" />
+                  </td>
+                  <td class="product-col-text" width="42%" valign="middle" dir="ltr" style="padding-right:8px;">
+                    <h3 class="text-forest" style="margin:0 0 4px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:27px; line-height:33px; font-weight:700; color:#0D2D20;">
+                      Kizhi Potli
+                    </h3>
+                    <p class="text-forest" style="margin:0 0 2px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; font-weight:bold; color:#0D2D20;">
+                      With 10ml Kairtis Oil Free
+                    </p>
+                    <p class="text-gold-label" style="margin:0 0 12px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:14px; line-height:20px; font-style:italic; color:#7D5E22;">
+                      Traditional Ayurvedic Herbal Massage Potli
+                    </p>
+                    <p class="text-body" style="margin:0 0 14px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#292820;">
+                      Soothing warmth used in traditional potli massage for joint comfort and muscle relaxation.
+                    </p>
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #E9E0D0;">
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold; padding-top:8px;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-top:8px; padding-bottom:4px;">Helps reduce stiffness &amp; joint discomfort</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Reduces inflammation naturally</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20; padding-bottom:4px;">Supports joint flexibility &amp; mobility</td>
+                      </tr>
+                      <tr>
+                        <td width="14" valign="top" style="color:#C9A45C; font-size:15px; line-height:22px; font-weight:bold;">&bull;</td>
+                        <td class="text-forest" style="font-family:Arial, Helvetica, sans-serif; font-size:13.5px; line-height:22px; font-weight:bold; color:#0D2D20;">Supports relaxation of muscles &amp; surrounding tissues</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ============================================================
+               MANAGING DIRECTOR'S CLOSING MESSAGE
+               ============================================================ -->
+          <tr>
+            <td class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:34px 38px 34px 38px; border-bottom:1px solid #E9E0D0;">
+              <p class="text-body" style="margin:0 0 13px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#292820;">
+                We sincerely believe that the new <strong style="color:#0D2D20;">VEDANEST</strong> division will add value to our existing portfolio and offer our valued customers more choices rooted in the goodness of Ayurveda.
+              </p>
+              <p class="text-body" style="margin:0 0 13px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#292820;">
+                On this occasion, we seek your continued trust, encouragement and support as we take VEDANEST forward. Your association and patronage have always been an integral part of our journey, and we look forward to building many more milestones together.
+              </p>
+              <p class="text-body" style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:23px; color:#292820;">
+                Thank you for your continued confidence and association with Kairali.
+              </p>
+
+              <p class="text-body" style="margin:0 0 6px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:15px; font-style:italic; color:#5A554B;">
+                With warm regards,
+              </p>
+              <p class="text-forest" style="margin:0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:18px; font-weight:700; color:#0D2D20;">
+                Managing Director
+              </p>
+              <p class="text-body" style="margin:3px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#5A554B;">
+                Kairali Ayurvedic Products Pvt. Ltd.
+              </p>
+
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:22px; border-top:1px solid #C9A45C;">
+                <tr>
+                  <td align="center" style="padding-top:16px;">
+                    <p class="text-forest" style="margin:0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:16px; line-height:24px; font-style:italic; font-weight:600; color:#0D2D20;">
+                      &ldquo;Inspired by Timeless Ayurveda, created for Modern Living.&rdquo;
                     </p>
                   </td>
                 </tr>
-                <!-- [/ASTHA COPY SLOT: PARTNER WITH KAIRALI] -->
+              </table>
+            </td>
+          </tr>
 
-                <!-- Section E: Crisp Warm Ivory Business Enquiry Form Panel -->
+          <!-- ============================================================
+               PARTNER WITH VEDANEST & BUSINESS ENQUIRY FORM (WARM SAND + IVORY)
+               ============================================================ -->
+          <tr id="enquiry-form">
+            <td class="band-sand mobile-pad" style="background-color:#F2ECE0; padding:38px 30px 42px 30px; border-top:2px solid #C9A45C;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <td class="form-panel" style="background-color:#FBF8F0; border:1px solid #C9A45C; border-radius:8px; padding:30px 26px;">
-                    <h3 class="text-forest" style="margin:0 0 6px 0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:22px; line-height:28px; font-weight:600; color:#0D2D20; text-align:center;">
-                      Quick Business Enquiry
+                  <td align="center" style="padding-bottom:24px;">
+                    <p class="text-gold-label" style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; letter-spacing:2.4px; text-transform:uppercase; color:#7D5E22;">
+                      RETAIL, DISTRIBUTION &amp; PRODUCT ENQUIRIES
+                    </p>
+                    <h2 class="section-heading text-forest" style="margin:8px 0 0 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:28px; line-height:35px; font-weight:600; color:#0D2D20;">
+                      Partner With VEDANEST
+                    </h2>
+                    <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:14px auto;">
+                      <tr>
+                        <td style="width:42px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
+                        <td style="padding:0 10px; color:#C9A45C; font-size:10px; line-height:10px;">&#9670;</td>
+                        <td style="width:42px; height:1px; background-color:#C9A45C; font-size:1px; line-height:1px;">&nbsp;</td>
+                      </tr>
+                    </table>
+                    <p class="text-body" style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:22px; color:#292820;">
+                      Bring the new VEDANEST OTC Ayurvedic range to your store, pharmacy, or distribution network. Share your details and our team will connect with you.
+                    </p>
+                  </td>
+                </tr>
+
+                <!-- Warm Ivory Business Enquiry Form Panel -->
+                <tr>
+                  <td class="form-panel" style="background-color:#FFFFFF; border:1px solid #C9A45C; border-radius:6px; padding:28px 26px;">
+                    <h3 class="text-forest" style="margin:0 0 6px 0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:22px; line-height:28px; font-weight:600; color:#0D2D20; text-align:center;">
+                      Business Enquiry Form
                     </h3>
-                    <p class="text-body" style="margin:0 0 22px 0; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#535C50; text-align:center;">
-                      Interested in our products? Share your details and our team will connect with you.
+                    <p class="text-body" style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#5A554B; text-align:center;">
+                      Complete the form below and our Kairali VEDANEST team will get in touch promptly.
                     </p>
 
                     <div id="preselect-note" class="k-preselect-note" style="display:none;"></div>
@@ -577,17 +678,17 @@
                     <form id="kairali-enquiry-form" action="https://www.kairaliproducts.in/pages/new-arrivals#enquiry-form" method="get" target="_blank" novalidate style="margin:0;">
                       <input type="hidden" name="utm_source" value="email" />
                       <input type="hidden" name="utm_medium" value="email" />
-                      <input type="hidden" name="utm_campaign" value="kairali_new_product_launch" />
+                      <input type="hidden" name="utm_campaign" value="vedanest_official_launch" />
                       <input type="hidden" name="utm_content" value="inline_email_form" />
 
                       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                        <!-- Row 1: Enquiry Type & Product Selection -->
+                        <!-- Row 1: Enquiry Type & Interested Product -->
                         <tr>
                           <td class="form-col" width="50%" valign="top" style="padding:0 7px 12px 0;">
-                            <label for="f-type" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-type" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               Enquiry Type *
                             </label>
-                            <select id="f-type" name="type" class="k-select" required style="width:100%; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;">
+                            <select id="f-type" name="type" class="k-select" required style="width:100%; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;">
                               <option value="">Select enquiry type</option>
                               <option value="retailer">Retailer</option>
                               <option value="distributor">Distributor</option>
@@ -595,16 +696,16 @@
                             <span id="err-type" class="k-error"></span>
                           </td>
                           <td class="form-col" width="50%" valign="top" style="padding:0 0 12px 7px;">
-                            <label for="f-product" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
-                              Product Selection *
+                            <label for="f-product" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
+                              Interested Product *
                             </label>
-                            <select id="f-product" name="product" class="k-select" required style="width:100%; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;">
+                            <select id="f-product" name="product" class="k-select" required style="width:100%; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;">
                               <option value="">Select product</option>
                               <option value="veda-fresh">Veda Fresh</option>
                               <option value="vaa-oil">Vaa Oil</option>
                               <option value="triphala-tablets">Triphala Tablets</option>
-                              <option value="kizhi-potli">Kizhi Potli with Kairtis Oil</option>
-                              <option value="all-products">Interested in All Products</option>
+                              <option value="kizhi-potli">Kizhi Potli</option>
+                              <option value="all-products">All Products</option>
                             </select>
                             <span id="err-product" class="k-error"></span>
                           </td>
@@ -613,34 +714,34 @@
                         <!-- Row 2: Full Name & Business / Company Name -->
                         <tr>
                           <td class="form-col" width="50%" valign="top" style="padding:0 7px 12px 0;">
-                            <label for="f-name" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-name" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               Full Name *
                             </label>
-                            <input id="f-name" type="text" name="fullName" class="k-input" placeholder="Your full name" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;" />
+                            <input id="f-name" type="text" name="fullName" class="k-input" placeholder="Your full name" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;" />
                             <span id="err-name" class="k-error"></span>
                           </td>
                           <td class="form-col" width="50%" valign="top" style="padding:0 0 12px 7px;">
-                            <label for="f-company" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-company" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               Business / Company Name
                             </label>
-                            <input id="f-company" type="text" name="companyName" class="k-input" placeholder="Store or company name" style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;" />
+                            <input id="f-company" type="text" name="companyName" class="k-input" placeholder="Store or company name" style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;" />
                           </td>
                         </tr>
 
                         <!-- Row 3: Email Address & Mobile Number -->
                         <tr>
                           <td class="form-col" width="50%" valign="top" style="padding:0 7px 12px 0;">
-                            <label for="f-email" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-email" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               Email Address *
                             </label>
-                            <input id="f-email" type="email" name="email" class="k-input" placeholder="you@business.com" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;" />
+                            <input id="f-email" type="email" name="email" class="k-input" placeholder="you@business.com" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;" />
                             <span id="err-email" class="k-error"></span>
                           </td>
                           <td class="form-col" width="50%" valign="top" style="padding:0 0 12px 7px;">
-                            <label for="f-mobile" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-mobile" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               Mobile Number *
                             </label>
-                            <input id="f-mobile" type="tel" name="mobile" class="k-input" placeholder="+91 98765 43210" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;" />
+                            <input id="f-mobile" type="tel" name="mobile" class="k-input" placeholder="+91 98765 43210" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;" />
                             <span id="err-mobile" class="k-error"></span>
                           </td>
                         </tr>
@@ -648,17 +749,17 @@
                         <!-- Row 4: City & State -->
                         <tr>
                           <td class="form-col" width="50%" valign="top" style="padding:0 7px 12px 0;">
-                            <label for="f-city" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-city" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               City *
                             </label>
-                            <input id="f-city" type="text" name="city" class="k-input" placeholder="Your city" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;" />
+                            <input id="f-city" type="text" name="city" class="k-input" placeholder="Your city" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;" />
                             <span id="err-city" class="k-error"></span>
                           </td>
                           <td class="form-col" width="50%" valign="top" style="padding:0 0 12px 7px;">
-                            <label for="f-state" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-state" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               State *
                             </label>
-                            <input id="f-state" type="text" name="state" class="k-input" placeholder="Your state" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;" />
+                            <input id="f-state" type="text" name="state" class="k-input" placeholder="Your state" required style="width:100%; box-sizing:border-box; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;" />
                             <span id="err-state" class="k-error"></span>
                           </td>
                         </tr>
@@ -666,10 +767,10 @@
                         <!-- Row 5: Business Type (Includes Personal Use) -->
                         <tr>
                           <td colspan="2" style="padding-bottom:12px;">
-                            <label for="f-btype" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-btype" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               Business Type
                             </label>
-                            <select id="f-btype" name="businessType" class="k-select" style="width:100%; height:41px; padding:6px 10px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;">
+                            <select id="f-btype" name="businessType" class="k-select" style="width:100%; height:41px; padding:6px 10px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;">
                               <option value="">Select business type</option>
                               <option value="Ayurvedic Store">Ayurvedic Store</option>
                               <option value="Pharmacy">Pharmacy</option>
@@ -685,28 +786,28 @@
                         <!-- Row 6: Message -->
                         <tr>
                           <td colspan="2" style="padding-bottom:12px;">
-                            <label for="f-message" class="text-forest" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:11px; font-weight:700; color:#0D2D20; margin-bottom:5px;">
+                            <label for="f-message" class="text-forest" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; color:#0D2D20; margin-bottom:5px;">
                               Message (Optional)
                             </label>
-                            <textarea id="f-message" name="message" class="k-textarea" rows="3" placeholder="Share your store location, distribution coverage, or products of interest..." style="width:100%; box-sizing:border-box; padding:8px 11px; font-family:'Roboto', Arial, sans-serif; font-size:13px; color:#343A32; background-color:#FFFFFF; border:1px solid #C9C2B0; border-radius:5px;"></textarea>
+                            <textarea id="f-message" name="message" class="k-textarea" rows="3" placeholder="Share your store location, distribution coverage, or products of interest..." style="width:100%; box-sizing:border-box; padding:8px 11px; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#292820; background-color:#FBF8F0; border:1px solid #C9BFA9; border-radius:4px;"></textarea>
                           </td>
                         </tr>
 
                         <!-- Row 7: Privacy Consent Checkbox (Required) -->
                         <tr>
                           <td colspan="2" style="padding-bottom:16px;">
-                            <label for="f-consent" class="text-body" style="display:block; font-family:'Roboto', Arial, sans-serif; font-size:12px; line-height:18px; color:#343A32; cursor:pointer;">
+                            <label for="f-consent" class="text-body" style="display:block; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#292820; cursor:pointer;">
                               <input id="f-consent" type="checkbox" name="consent" value="yes" required style="vertical-align:middle; margin:0 8px 0 0;" />
-                              I agree to be contacted by Kairali Ayurvedic Products regarding my business enquiry. *
+                              I agree to be contacted by Kairali Ayurvedic Products regarding my VEDANEST enquiry. *
                             </label>
                             <span id="err-consent" class="k-error"></span>
                           </td>
                         </tr>
 
-                        <!-- Row 8: Muted Gold Primary Submit CTA -->
+                        <!-- Row 8: Gold Primary Submit CTA -->
                         <tr>
                           <td colspan="2" align="center">
-                            <button id="f-submit" type="submit" style="width:100%; background-color:#C9A45C; color:#0D2D20; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:13px; font-weight:700; letter-spacing:1.6px; text-transform:uppercase; padding:14px 24px; border:0; border-radius:5px; cursor:pointer;">
+                            <button id="f-submit" type="submit" style="width:100%; background-color:#C9A45C; color:#0D2D20; font-family:Arial, Helvetica, sans-serif; font-size:13px; font-weight:bold; letter-spacing:1.6px; text-transform:uppercase; padding:14px 24px; border:0; border-radius:4px; cursor:pointer;">
                               SUBMIT BUSINESS ENQUIRY
                             </button>
                           </td>
@@ -716,6 +817,28 @@
                       <!-- Live Honest Status Feedback (browser only) -->
                       <div id="f-status" class="k-status" style="display:none;" role="status" aria-live="polite"></div>
                     </form>
+
+                    <!-- Hosted Landing Page Fallback for Email Clients with Limited Form Support -->
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px; border-top:1px solid #E9E0D0;">
+                      <tr>
+                        <td align="center" style="padding-top:14px;">
+                          <p class="text-body" style="margin:0 0 10px 0; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:18px; color:#5A554B;">
+                            Opening this email in Outlook or Gmail? Complete your enquiry directly on our website:
+                          </p>
+                          <!--[if mso]>
+                          <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://www.kairaliproducts.in/pages/new-arrivals?utm_source=email&amp;utm_medium=email&amp;utm_campaign=vedanest_official_launch&amp;utm_content=open_enquiry_form#enquiry-form" style="height:40px;v-text-anchor:middle;width:210px;" arcsize="10%" strokecolor="#0D2D20" fillcolor="#0D2D20">
+                            <w:anchorlock/>
+                            <center style="color:#FBF8F0;font-family:Arial,sans-serif;font-size:12px;font-weight:bold;letter-spacing:1.3px;">OPEN ENQUIRY FORM</center>
+                          </v:roundrect>
+                          <![endif]-->
+                          <!--[if !mso]><!-- -->
+                          <a href="https://www.kairaliproducts.in/pages/new-arrivals?utm_source=email&amp;utm_medium=email&amp;utm_campaign=vedanest_official_launch&amp;utm_content=open_enquiry_form#enquiry-form" target="_blank" style="display:inline-block; background-color:#0D2D20; color:#FBF8F0; font-family:Arial, Helvetica, sans-serif; font-size:12px; font-weight:bold; letter-spacing:1.3px; text-transform:uppercase; text-decoration:none; padding:10px 22px; border-radius:4px;">
+                            OPEN ENQUIRY FORM
+                          </a>
+                          <!--<![endif]-->
+                        </td>
+                      </tr>
+                    </table>
                   </td>
                 </tr>
               </table>
@@ -723,43 +846,38 @@
           </tr>
 
           <!-- ============================================================
-               SECTION F: LIGHT EDITORIAL FOOTER WITH SELECTIVE FOREST GREEN ACCENTS
+               DEEP FOREST GREEN FOOTER WITH IVORY TYPOGRAPHY & GOLD DETAILS
                ============================================================ -->
           <tr>
-            <td align="center" class="band-ivory mobile-pad" style="background-color:#FBF8F0; padding:30px 32px; color:#535C50; font-family:'Roboto', Arial, Helvetica, sans-serif; font-size:12px; line-height:20px; border-top:1px solid #DDE3C8;">
-              <p class="text-forest" style="margin:0; font-family:'Gelasio', Georgia, 'Times New Roman', serif; font-size:16px; font-weight:600; color:#0D2D20;">
-                Kairali Ayurvedic Products Pvt. Ltd.
+            <td align="center" class="mobile-pad" style="background-color:#0D2D20; padding:34px 32px; color:#E9E0D0; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:20px; border-top:3px solid #C9A45C;">
+              <p style="margin:0; font-family:'Playfair Display', Georgia, 'Times New Roman', serif; font-size:17px; font-weight:600; color:#FBF8F0; letter-spacing:1px;">
+                VEDANEST &nbsp;<span style="color:#C9A45C;">&middot;</span>&nbsp; Kairali Ayurvedic Products Pvt. Ltd.
               </p>
-              <p class="text-body" style="margin:8px 0 0 0; color:#535C50;">
+              <p style="margin:8px 0 0 0; color:#D8D2C5;">
                 121/1-A1, Karatupalayam Village, Samathur, Pollachi &ndash; 642 123, Tamil Nadu
               </p>
-              <p class="text-body" style="margin:8px 0 0 0; color:#343A32;">
-                Customer Care: <a href="tel:+919555156156" style="color:#0D2D20; font-weight:600; text-decoration:none;">+91-9555156156</a> &nbsp;|&nbsp;
-                Email: <a href="mailto:support@kairaliproducts.com" style="color:#0D2D20; font-weight:600; text-decoration:none;">support@kairaliproducts.com</a>
+              <p style="margin:8px 0 0 0; color:#FBF8F0;">
+                Customer Care: <a href="tel:+919555156156" style="color:#C9A45C; text-decoration:none; font-weight:bold;">+91-9555156156</a> &nbsp;|&nbsp;
+                Email: <a href="mailto:support@kairaliproducts.com" style="color:#C9A45C; text-decoration:none; font-weight:bold;">support@kairaliproducts.com</a>
               </p>
               <p style="margin:4px 0 0 0;">
-                Website: <a href="https://www.kairaliproducts.in?utm_source=email&amp;utm_medium=email&amp;utm_campaign=kairali_new_product_launch&amp;utm_content=footer_website" target="_blank" style="color:#7B5D20; font-weight:600; text-decoration:underline;">www.kairaliproducts.in</a>
+                Website: <a href="https://www.kairaliproducts.in?utm_source=email&amp;utm_medium=email&amp;utm_campaign=vedanest_official_launch&amp;utm_content=footer_website" target="_blank" style="color:#C9A45C; text-decoration:underline;">www.kairaliproducts.in</a>
               </p>
 
               <!-- Verified Official Social Links -->
-              <p style="margin:16px 0 0 0; font-size:12px;">
-                <a href="https://www.facebook.com/KairaliAyurvedicProducts" target="_blank" style="color:#0D2D20; font-weight:500; text-decoration:none; margin:0 8px;">Facebook</a> &middot;
-                <a href="https://www.instagram.com/kairali_ayurvedic_products" target="_blank" style="color:#0D2D20; font-weight:500; text-decoration:none; margin:0 8px;">Instagram</a> &middot;
-                <a href="https://www.youtube.com/user/kairaliayurvedagroup" target="_blank" style="color:#0D2D20; font-weight:500; text-decoration:none; margin:0 8px;">YouTube</a> &middot;
-                <a href="https://x.com/Kairali_Group" target="_blank" style="color:#0D2D20; font-weight:500; text-decoration:none; margin:0 8px;">X</a>
+              <p style="margin:18px 0 0 0; font-size:12px;">
+                <a href="https://www.facebook.com/KairaliAyurvedicProducts" target="_blank" style="color:#FBF8F0; text-decoration:none; margin:0 8px;">Facebook</a> &middot;
+                <a href="https://www.instagram.com/kairali_ayurvedic_products" target="_blank" style="color:#FBF8F0; text-decoration:none; margin:0 8px;">Instagram</a> &middot;
+                <a href="https://www.youtube.com/user/kairaliayurvedagroup" target="_blank" style="color:#FBF8F0; text-decoration:none; margin:0 8px;">YouTube</a> &middot;
+                <a href="https://x.com/Kairali_Group" target="_blank" style="color:#FBF8F0; text-decoration:none; margin:0 8px;">X</a>
               </p>
 
               <!-- ESP Unsubscribe Placeholder -->
-              <p style="margin:16px 0 0 0; padding-top:14px; border-top:1px solid #E5DEC9; font-size:11px; color:#6D766A;">
-                You are receiving this email as a valued Kairali customer or business partner.<br />
-                No longer wish to receive these updates? <a href="{{unsubscribe_url}}" style="color:#7B5D20; text-decoration:underline;">Unsubscribe here</a>.
+              <p style="margin:18px 0 0 0; padding-top:14px; border-top:1px solid #244536; font-size:11px; color:#B7C0B8;">
+                You are receiving this email as a valued Kairali customer or business associate.<br />
+                No longer wish to receive these updates? <a href="{{unsubscribe_url}}" style="color:#C9A45C; text-decoration:underline;">Unsubscribe here</a>.
               </p>
             </td>
-          </tr>
-
-          <!-- Selective Forest Green Bottom Editorial Rule -->
-          <tr>
-            <td style="height:4px; background-color:#0D2D20; font-size:1px; line-height:1px;">&nbsp;</td>
           </tr>
         </table>
 
@@ -793,8 +911,8 @@
         "veda-fresh": "Veda Fresh",
         "vaa-oil": "Vaa Oil",
         "triphala-tablets": "Triphala Tablets",
-        "kizhi-potli": "Kizhi Potli with Kairtis Oil",
-        "all-products": "Interested in All Products"
+        "kizhi-potli": "Kizhi Potli",
+        "all-products": "All Products"
       };
 
       var form = document.getElementById("kairali-enquiry-form");
@@ -805,7 +923,7 @@
       var submitBtn = document.getElementById("f-submit");
 
       function track(eventName, extra) {
-        var payload = Object.assign({ campaign: "kairali_new_product_launch" }, extra || {});
+        var payload = Object.assign({ campaign: "vedanest_official_launch" }, extra || {});
         if (typeof window.gtag === "function") {
           window.gtag("event", eventName, payload);
         } else if (Array.isArray(window.dataLayer)) {
@@ -905,8 +1023,8 @@
           if (params.get(k)) utms[k] = params.get(k);
         });
 
-        // Preserves businessType including "Personal Use" for CRM / backend payload
         var payload = {
+          brand: "VEDANEST",
           enquiryType: enquiryType,
           selectedProduct: selectedProduct,
           fullName: fullName,
@@ -923,10 +1041,11 @@
           submittedAt: new Date().toISOString()
         };
 
-        var mailSubject = encodeURIComponent("Kairali " + (enquiryType === "retailer" ? "Retailer" : "Distributor") + " Enquiry — " + fullName);
+        var mailSubject = encodeURIComponent("VEDANEST " + (enquiryType === "retailer" ? "Retailer" : "Distributor") + " Enquiry — " + fullName);
         var mailBody = encodeURIComponent(
+          "Brand: VEDANEST (Kairali OTC Ayurvedic Division)\n" +
           "Enquiry Type: " + enquiryType.toUpperCase() + "\n" +
-          "Product: " + (PRODUCT_LABELS[selectedProduct] || selectedProduct) + "\n" +
+          "Interested Product: " + (PRODUCT_LABELS[selectedProduct] || selectedProduct) + "\n" +
           "Full Name: " + fullName + "\n" +
           (companyName ? "Business / Company: " + companyName + "\n" : "") +
           "Email: " + email + "\n" +
@@ -938,7 +1057,7 @@
         var mailtoHref = "mailto:" + SUPPORT_EMAIL + "?subject=" + mailSubject + "&body=" + mailBody;
 
         if (!LEAD_ENDPOINT_URL) {
-          track("submit_enquiry_unconfigured", {
+          track("submit_vedanest_enquiry_unconfigured", {
             enquiry_type: enquiryType,
             product: selectedProduct,
             business_type: businessType || "not_specified"
@@ -947,9 +1066,9 @@
             "notice",
             "<strong>Form validated &mdash; backend lead endpoint not yet connected.</strong><br>" +
             "Your enquiry was <strong>not</strong> stored automatically because <code>LEAD_ENDPOINT_URL</code> is not configured in this standalone file. " +
-            "Send your pre-filled enquiry directly right now:<br><br>" +
-            '<a href="' + mailtoHref + '" style="display:inline-block;background:#0D2D20;color:#FBF8F0;padding:9px 16px;border-radius:4px;text-decoration:none;font-weight:700;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-right:10px;">Send via Email</a>' +
-            '<a href="tel:' + SUPPORT_PHONE + '" style="display:inline-block;color:#0D2D20;font-weight:700;font-size:12px;text-decoration:underline;">Call ' + SUPPORT_PHONE + "</a>"
+            "Send your pre-filled VEDANEST enquiry directly right now:<br><br>" +
+            '<a href="' + mailtoHref + '" style="display:inline-block;background:#0D2D20;color:#FBF8F0;padding:9px 16px;border-radius:4px;text-decoration:none;font-weight:bold;font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-right:10px;">Send via Email</a>' +
+            '<a href="tel:' + SUPPORT_PHONE + '" style="display:inline-block;color:#0D2D20;font-weight:bold;font-size:12px;text-decoration:underline;">Call ' + SUPPORT_PHONE + "</a>"
           );
           return;
         }
@@ -966,19 +1085,19 @@
           .then(function (res) {
             if (!res.ok) throw new Error("HTTP " + res.status);
             lastFingerprint = fingerprint;
-            track("submit_business_enquiry", {
+            track("submit_vedanest_enquiry", {
               enquiry_type: enquiryType,
               product: selectedProduct,
               business_type: businessType || "not_specified"
             });
-            showStatus("success", "<strong>Thank you, " + fullName.replace(/</g, "&lt;") + ".</strong> Your " + enquiryType + " enquiry has been submitted successfully. Our Kairali team will connect with you shortly.");
+            showStatus("success", "<strong>Thank you, " + fullName.replace(/</g, "&lt;") + ".</strong> Your VEDANEST " + enquiryType + " enquiry has been submitted successfully. Our team will connect with you shortly.");
             form.reset();
           })
           .catch(function () {
             showStatus(
               "error",
               "<strong>Unable to submit online right now.</strong> Please try again or " +
-              '<a href="' + mailtoHref + '" style="color:#7D1E1F;font-weight:700;text-decoration:underline;">send your enquiry via email</a>.'
+              '<a href="' + mailtoHref + '" style="color:#7D1E1F;font-weight:bold;text-decoration:underline;">send your enquiry via email</a>.'
             );
           })
           .finally(function () {
