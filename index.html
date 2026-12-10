@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kairali Product Launch Emailer — Interactive Browser Preview</title>
+  <link rel="stylesheet" href="email.css">
+</head>
+<body>
+  <header class="preview-bar">
+    <div class="preview-bar__title">
+      <strong>Kairali New Arrivals — Emailer Preview</strong>
+      <span>Source: <code>emailer/email.html</code> &middot; Plain text: <code>emailer/email.txt</code></span>
+    </div>
+    <div class="preview-controls" role="toolbar" aria-label="Email Preview Modes">
+      <button type="button" class="preview-btn is-active" id="btn-desktop">Desktop (600px)</button>
+      <button type="button" class="preview-btn" id="btn-mobile">Mobile (375px)</button>
+      <button type="button" class="preview-btn" id="btn-dark">Dark Mode Test</button>
+      <button type="button" class="preview-btn" id="btn-plain">Plain Text</button>
+      <a class="preview-btn" href="../index.html?product=veda-fresh#enquiry-form" style="text-decoration:none;">Test Product Form &rarr;</a>
+      <a class="preview-btn" href="../index.html?type=retailer#enquiry-form" style="text-decoration:none;">Test Retailer Form &rarr;</a>
+      <a class="preview-btn" href="../index.html?type=distributor#enquiry-form" style="text-decoration:none;">Test Distributor Form &rarr;</a>
+    </div>
+  </header>
+
+  <main class="preview-stage">
+    <div class="preview-meta">
+      <span><strong>Subject:</strong> Introducing 4 New Ayurvedic Essentials from Kairali</span>
+      <span><strong>Alt Subject:</strong> Partner with Kairali &ndash; Discover Our New Product Collection</span>
+      <span><strong>Preheader:</strong> Explore four new Ayurvedic products and enquire about Retailer and Distributor opportunities.</span>
+    </div>
+
+    <div class="preview-frame-wrap" id="frame-wrap">
+      <iframe
+        id="email-iframe"
+        class="preview-iframe"
+        src="email.html"
+        title="Kairali Product Launch HTML Email Preview"
+      ></iframe>
+    </div>
+
+    <pre class="preview-plain" id="plain-view" hidden>KAIRALI AYURVEDIC PRODUCTS — NEW PRODUCT COLLECTION
+===================================================
+
+INTRODUCING FOUR NEW AYURVEDIC WELLNESS ESSENTIALS
+
+Discover Kairali's latest additions, inspired by traditional Ayurvedic wisdom and created for everyday wellness.
+
+Explore New Arrivals:
+https://www.kairaliproducts.in/pages/new-arrivals?utm_source=email&utm_medium=email&utm_campaign=kairali_new_product_launch&utm_content=hero_cta
+
+---------------------------------------------------
+THE NEW COLLECTION
+---------------------------------------------------
+
+1. VEDA FRESH — Ayurvedic Tablet Toothpaste
+Simply Chew & Gargle. A refreshing addition to everyday oral care.
+
+2. VAA OIL — Ayurvedic Oral Care Oil
+Rediscover the traditional Ayurvedic practice of oil-pulling.
+
+3. TRIPHALA TABLETS — Digestive Wellness
+Three Fruits. One Timeless Tradition.
+
+4. KIZHI POTLI WITH KAIRTIS OIL — Traditional Ayurvedic Herbal Massage Potli
+Experience traditional herbal massage with FREE Kairtis Oil – 10 ml.
+
+---------------------------------------------------
+INTERESTED IN BECOMING A KAIRALI RETAILER OR DISTRIBUTOR?
+---------------------------------------------------
+
+Bring Kairali's Ayurvedic wellness collection to your customers. Connect with our team to explore retail and distribution opportunities.
+
+Retailer Enquiry:
+https://www.kairaliproducts.in/pages/new-arrivals?type=retailer&utm_source=email&utm_medium=email&utm_campaign=kairali_new_product_launch&utm_content=retailer_cta#business-enquiry
+
+Distributor Enquiry:
+https://www.kairaliproducts.in/pages/new-arrivals?type=distributor&utm_source=email&utm_medium=email&utm_campaign=kairali_new_product_launch&utm_content=distributor_cta#business-enquiry
+
+---------------------------------------------------
+KAIRALI AYURVEDIC PRODUCTS PVT. LTD.
+121/1-A1, Karatupalayam Village, Samathur, Pollachi - 642 123, Tamil Nadu
+Customer Care: +91-9555156156
+Email: support@kairaliproducts.com
+Website: https://www.kairaliproducts.in
+Unsubscribe: {{unsubscribe_url}}</pre>
+  </main>
+
+  <script>
+    (function () {
+      const iframe = document.getElementById("email-iframe");
+      const frameWrap = document.getElementById("frame-wrap");
+      const plainView = document.getElementById("plain-view");
+      const btnDesktop = document.getElementById("btn-desktop");
+      const btnMobile = document.getElementById("btn-mobile");
+      const btnDark = document.getElementById("btn-dark");
+      const btnPlain = document.getElementById("btn-plain");
+      let darkModeOn = false;
+
+      function applyDarkModeToIframe() {
+        try {
+          const doc = iframe.contentDocument;
+          if (!doc || !doc.head) return;
+          const existing = doc.getElementById("preview-dark-override");
+          if (darkModeOn && !existing) {
+            const style = doc.createElement("style");
+            style.id = "preview-dark-override";
+            style.textContent = `
+              body, .email-bg { background-color: #0B120E !important; }
+              .band-ivory { background-color: #161F1A !important; }
+              .band-sage { background-color: #1B2721 !important; }
+              .form-panel { background-color: #1D2822 !important; border-color: #46574C !important; }
+              .text-forest { color: #FBF8F0 !important; }
+              .text-body { color: #D7DDD6 !important; }
+              .text-gold-label { color: #D8B774 !important; }
+              .usp-pill { background-color: #27382E !important; color: #DDE3C8 !important; }
+            `;
+            doc.head.appendChild(style);
+          } else if (!darkModeOn && existing) {
+            existing.remove();
+          }
+        } catch {
+          // On file:// protocol, CSS filter fallback provides visual dark preview
+          iframe.style.filter = darkModeOn ? "invert(0.88) hue-rotate(180deg)" : "";
+        }
+      }
+
+      iframe.addEventListener("load", () => {
+        try {
+          const doc = iframe.contentDocument;
+          if (doc && doc.body) {
+            iframe.style.height = Math.max(doc.body.scrollHeight + 28, 1200) + "px";
+          }
+          applyDarkModeToIframe();
+        } catch {
+          iframe.style.height = "1680px";
+        }
+      });
+
+      function setActive(activeBtn) {
+        [btnDesktop, btnMobile, btnPlain].forEach((b) => b.classList.remove("is-active"));
+        if (activeBtn) activeBtn.classList.add("is-active");
+      }
+
+      btnDesktop.addEventListener("click", () => {
+        frameWrap.hidden = false;
+        plainView.hidden = true;
+        frameWrap.classList.remove("is-mobile");
+        setActive(btnDesktop);
+      });
+
+      btnMobile.addEventListener("click", () => {
+        frameWrap.hidden = false;
+        plainView.hidden = true;
+        frameWrap.classList.add("is-mobile");
+        setActive(btnMobile);
+      });
+
+      btnDark.addEventListener("click", () => {
+        darkModeOn = !darkModeOn;
+        btnDark.classList.toggle("is-active", darkModeOn);
+        applyDarkModeToIframe();
+      });
+
+      btnPlain.addEventListener("click", () => {
+        frameWrap.hidden = true;
+        plainView.hidden = false;
+        setActive(btnPlain);
+      });
+    })();
+  </script>
+</body>
+</html>
